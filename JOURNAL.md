@@ -3,7 +3,7 @@ title: "Nyanpad"
 github: "https://github.com/SwiftDust/nyanpad"
 description: "A Nyan Cat-shaped macropad"
 created_at: "2026-08-25"
-total_time: "10h 54m"
+total_time: "11h 54m"
 ---
 
 # August 25, 2026
@@ -83,3 +83,14 @@ After consulting with a friend I figured out that I'd been doing it all wrong an
 ![](https://fabricate.hackclub-assets.com/27d18d988c2896e665701e3050f31574aa7237d077f415aabed96c057820e129/image-png/Schermafdruk_20261108_210945.png)
 
 **Total time spent: 1h 38m**
+
+# December 26, 2026: Fixed issues with my PCB
+<!-- fabricate:entry 7974 -->
+
+I fixed some issues the reviewer had with my design and, along the way, found out some other stuff that wasn't working as expected! For example, the screen didn't fit in the case. Good thing it was returned.
+
+Note to reviewers: I used some AI (GPT-6.3 Astra) to help me with Onshape, as the Christmas period is really busy for me and after this I have another project with a deadline to meet. I hope this isn't an issue... It didn't design anything, but it found some mistakes in my design and fixed them afterwards
+
+![](https://fabricate.hackclub-assets.com/b68f0c870443f18cb5dad75b719230a55112ed0a1ee8751959d655e31c9e49be/image-png/Screenshot-qCkEXr.png)
+
+**Total time spent: 1h**
